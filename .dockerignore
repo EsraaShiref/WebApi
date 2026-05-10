@@ -1,0 +1,13 @@
+**/.git
+      **/.gitignore
+      **/.vs
+      **/.vscode
+      **/*.user
+      **/bin
+      **/obj
+      **/node_modules
+      **/docker-compose*
+      **/Dockerfile*
+      **/.env
+      README.md
+      LICENSE
