@@ -67,7 +67,7 @@ WebApi/
 ### 1. Clone & Restore
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/WebApi.git
+git clone https://github.com/EsraaShiref/WebApi.git
 cd WebApi
 dotnet restore
 ```
